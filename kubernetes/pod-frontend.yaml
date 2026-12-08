@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: frontend-ralph
+  namespace: ralph
+spec:
+  containers:
+  - name: frontend
+    image: europe-west1-docker.pkg.dev/polytech-dijon/polytech-dijon/frontend-2026:ralph
+    imagePullPolicy: Always
+    ports:
+    - containerPort: 80
+      name: http
+      protocol: TCP
